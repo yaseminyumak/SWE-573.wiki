@@ -1,4 +1,6 @@
 
+<img width="524" height="268" alt="image" src="https://github.com/user-attachments/assets/2d38cde4-2e22-4c7a-9237-c9e98c5010b7" />
+
 **Git** is a distributed version control system used to track changes in source code during software development. It allows multiple developers to collaborate efficiently without overwriting each other's work.
 
 ## Key Features
