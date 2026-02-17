@@ -1,4 +1,4 @@
-# About Me
+## About Me
 
 **Education:**  
 I graduated from Boğaziçi University, Industrial Engineering department in 2019.
