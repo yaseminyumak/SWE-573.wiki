@@ -6,6 +6,7 @@ Agenda
 * Creating and managing labels
 * Creating a Wiki page
 * Overview of the term project
+* Action Items
 
 1. Creating GitLab Issues
 
@@ -35,4 +36,12 @@ Pages should be structured and readable.
 The Home page should include links to sub-pages.
 
 4. Term Project Overview
+
+5. Action Items (To Be Completed by Next Week)
+
+* Define scenarios
+* Draft an initial version of Software Requirements Specification (SRS)
+* Prepare initial mock-ups for the project
+
+
 
