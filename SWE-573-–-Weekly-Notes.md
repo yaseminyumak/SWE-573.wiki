@@ -7,8 +7,9 @@ Agenda
 * Creating a Wiki page
 * Overview of the term project
 
-Key Points:
+1. Creating GitLab Issues
 
+Key Points:
 The title should be short, clear, and action-oriented.
 The description should include:
 * Context / background
