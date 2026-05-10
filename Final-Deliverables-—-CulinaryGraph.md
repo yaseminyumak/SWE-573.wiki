@@ -22,3 +22,4 @@
 | Infra | **Keycloak realm & theme** | Realm export and branded login theme | [docker/keycloak/](https://github.com/yaseminyumak/SWE-573/tree/main/docker/keycloak) |
 | Data | **Demo seed script** | Optional content seed for demos | [docker/seed-content.sh](https://github.com/yaseminyumak/SWE-573/blob/main/docker/seed-content.sh) |
 | Repo | **Root README** | Clone, build, and high-level orientation | [README.md](https://github.com/yaseminyumak/SWE-573/blob/main/README.md) |
+| Submission | **Final demo video** | Screen recording walkthrough of the application | [Google Drive — Final_Demo.mov](https://drive.google.com/file/d/1ZtFyBF3sbTa0YbCQZyMFJmy8fHsM4wb2/view?usp=drive_link) |
